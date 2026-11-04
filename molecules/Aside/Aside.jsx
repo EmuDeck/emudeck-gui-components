@@ -391,7 +391,7 @@ function Aside({ css }) {
       description: t('aside.cards.remix.description'),
       button: t('aside.buttons.browsePacks'),
       btnCSS: 'btn-simple--1',
-      status: system === 'darwin',
+      status: branch.includes('dev') ? true : false,
       function: () => functions.navigate('/remix'),
     },
     {
@@ -411,7 +411,7 @@ function Aside({ css }) {
       description: t('aside.cards.ports.description'),
       button: t('aside.buttons.launch'),
       btnCSS: 'btn-simple--1',
-      status: system === 'darwin',
+      status: branch.includes('dev') ? true : false,
       function: () => functions.navigate('/ports'),
     },
     {
