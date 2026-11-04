@@ -54,7 +54,9 @@ function HeaderElectron({ title, bold }) {
   };
 
   // Release channel selector (top right, next to the version)
-  const releaseChannels = ['main', 'beta', 'early', 'early-unstable'];
+  const releaseChannels = window.electron.isFlatpak
+    ? ['main', 'beta']
+    : ['main', 'beta', 'early', 'early-unstable'];
   const [channelModal, setChannelModal] = useState(false);
   const [channelMenu, setChannelMenu] = useState(0);
   const targetChannel = useRef(null);
