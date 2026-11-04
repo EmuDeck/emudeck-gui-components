@@ -406,6 +406,16 @@ function Aside({ css }) {
     },
     {
       icon: [iconJoystick],
+      iconFlat: 'gamepad',
+      title: t('PortsPage.title'),
+      description: t('aside.cards.ports.description'),
+      button: t('aside.buttons.launch'),
+      btnCSS: 'btn-simple--1',
+      status: system === 'darwin',
+      function: () => functions.navigate('/ports'),
+    },
+    {
+      icon: [iconJoystick],
       iconFlat: 'joystick',
       title: 'Steam ROM Manager',
       description: t('aside.cards.srm.description'),
