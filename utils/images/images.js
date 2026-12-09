@@ -27,6 +27,8 @@ import imgsupermodel from 'assets/emulators/supermodel.png';
 import imgmodel2 from 'assets/emulators/model2.png';
 import imgbigpemu from 'assets/emulators/bigpemu.png';
 import imgshadps4 from 'assets/emulators/shadps4.png';
+import imgkytyps5 from 'assets/emulators/kytyps5.png';
+import imgzsnes from 'assets/emulators/zsnes.png';
 import imgFrontESDE from 'assets/frontends/esde.png';
 import imgFrontPegasus from 'assets/frontends/pegasus.png';
 import imgFrontSteam from 'assets/frontends/steam.png';
@@ -175,6 +177,8 @@ export {
   imgmodel2,
   imgbigpemu,
   imgshadps4,
+  imgkytyps5,
+  imgzsnes,
   imgFrontESDE,
   imgFrontPegasus,
   imgFrontSteam,
