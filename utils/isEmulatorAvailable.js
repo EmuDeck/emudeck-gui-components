@@ -1,4 +1,4 @@
-const notOnArm = ['pcsx2', 'shadps4'];
+const notOnArm = ['pcsx2', 'shadps4', 'kytyps5', 'zsnes'];
 const onlyOnArm = ['armsx2'];
 const notOnWindows = ['rmg', 'ares'];
 const notOnDarwin = [
@@ -17,6 +17,8 @@ const notOnDarwin = [
   'yuzu',
   'eden',
   'pegasus',
+  'kytyps5',
+  'zsnes',
 ];
 
 export const isEmulatorAvailable = (id, system, arch) => {
