@@ -40,6 +40,8 @@ import {
   imgbigpemu,
   imgmelonds,
   imgshadps4,
+  imgkytyps5,
+  imgzsnes,
 } from 'components/utils/images/images';
 
 const ipcChannel = window.electron.ipcRenderer;
@@ -176,6 +178,12 @@ function EmuDetail(props) {
         break;
       case 'shadps4':
         setStateImg({ img: imgshadps4 });
+        break;
+      case 'kytyps5':
+        setStateImg({ img: imgkytyps5 });
+        break;
+      case 'zsnes':
+        setStateImg({ img: imgzsnes });
         break;
 
       default:
